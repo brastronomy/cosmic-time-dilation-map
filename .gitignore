@@ -1,0 +1,5 @@
+# the light curves are downloaded from the original repositories
+data/
+__pycache__/
+*.pyc
+.venv/
