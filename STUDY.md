@@ -6,6 +6,8 @@
 
 Yes, as far as today's data can tell. This study measured how long 2,717 exploding stars lasted and compared the pace of time in 15 directions of the sky. If one side has slower time, the difference is smaller than 2.2%, with 95% confidence.
 
+A [second study](STUDY2.md), with 5,310 supernovae, repeated the question and lowered this limit to 1.7%.
+
 The question was proposed in 2023 by two astronomers, with simulated data [1]. I found no publication that answered it with real supernovae.
 
 ## Contents
@@ -222,7 +224,7 @@ Nine of the 15 bars touch zero, and ten would be expected if chance were the onl
 
 The dark bars are the shuffles in which chance created an unevenness equal to ours or larger.
 
-**Is there a slower side?** The program looked for the pair of opposite sides with the largest difference. It found 1.1%, and chance produces this or more 33% of the time. The largest unevenness that still fits the data is **2.2%**, with 95% confidence.
+**Is there a slower side?** The program looked for the side that stands out most from the average of the sky. It found 1.1%, and chance produces this or more 33% of the time. The largest value that still fits the data is **2.2%**, with 95% confidence. These numbers are relative to the average: if one side is 1.1% slower, the opposite side is 1.1% faster.
 
 **Would the program notice?** To find out, a false delay was put into the real curves, larger on one side of the sky and smaller on the other. The program received the altered data and redid everything from the start.
 
@@ -284,7 +286,7 @@ Five files do all the work. The [README](README.md) explains how to run them.
 
 ## 8. Conclusion
 
-**Distant time runs in slow motion, and the slowness is the same on every side that we can measure.** If one side differs from another, the difference is smaller than 2.2%.
+**Distant time runs in slow motion, and the slowness is the same on every side that we can measure.** If any side departs from the average of the sky, it is by less than 2.2%.
 
 ### The same song in 15 rooms
 
