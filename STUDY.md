@@ -1,6 +1,6 @@
 # Does time stretch equally in every direction of the sky?
 
-*An amateur study · December 29, 2026 · [Code and data](README.md)*
+*By Renato Moura Cavalcanti da Silva · An amateur study · December 29, 2026 · [Code and data](README.md)*
 
 > **Please read this first.** This is a learning project, not peer-reviewed research. The study was developed with an AI assistant (Claude, by Anthropic), which proposed the question, wrote the code, ran the calculations and drafted the text. The claim that this measurement is new rests on a short search, explained in section 6.
 

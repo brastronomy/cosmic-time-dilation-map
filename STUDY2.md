@@ -1,6 +1,6 @@
 # Does time stretch equally across the whole sky? Second study, with ZTF
 
-*An amateur study · December 29, 2026 · [Rules published before the result](PLAN.md) · [First study](STUDY.md)*
+*By Renato Moura Cavalcanti da Silva · An amateur study · December 29, 2026 · [Rules published before the result](PLAN.md) · [First study](STUDY.md)*
 
 > **Please read this first.** This is a learning project, not peer-reviewed research. It was developed with an AI assistant (Claude, by Anthropic), which proposed the question, wrote the code, ran the calculations and drafted the text.
 
@@ -101,7 +101,7 @@ On the map, the yellow dots are the supernovae of the first study, and the blue 
 
 **The new data.** The ZTF catalog, published in 2025, has 3,628 supernovae [1]. After following the quality marks of the ZTF team and removing the strange types, 2,628 remained. The cuts of the first study reduced this number to 2,595.
 
-**The rules.** They are in [PLAN.md](PLAN.md), which went online on December 29, 2026, at 23:09 UTC. The result was opened right after, with the same program that was already published.
+**The rules.** They are in [PLAN.md](PLAN.md), which went online on December 29, 2026, at 23:09 UTC. The result was opened right after, with the same program that was already published. The [version from before the result](https://github.com/brastronomy/cosmic-time-dilation-map/blob/37deca8/PLAN.md) is kept in the history of the repository.
 
 ## 2. Calculations by hand
 

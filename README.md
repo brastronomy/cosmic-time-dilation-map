@@ -9,11 +9,11 @@ A learning project about time dilation. It uses 5,310 exploding stars as clocks 
 There are two studies. Both start with a section without equations:
 
 - **[First study](STUDY.md)** ([PDF](study.pdf), [PDF in Portuguese](O%20tempo%20se%20estica%20igual%20em%20todas%20as%20dire%C3%A7%C3%B5es%20do%20c%C3%A9u.pdf)): 2,717 supernovae from many telescopes, 15 directions.
-- **[Second study](STUDY2.md)** ([PDF](study2.pdf), [PDF in Portuguese](O%20tempo%20se%20estica%20igual%20em%20todo%20o%20c%C3%A9u%20-%20segundo%20estudo.pdf)): 2,595 supernovae from one telescope (ZTF) added. The [rules](PLAN.md) were published before the result.
+- **[Second study](STUDY2.md)** ([PDF](study2.pdf), [PDF in Portuguese](O%20tempo%20se%20estica%20igual%20em%20todo%20o%20c%C3%A9u%20-%20segundo%20estudo.pdf)): 2,595 supernovae from one telescope (ZTF) added. It is finished: the [rules](PLAN.md) were published before the result ([frozen copy](https://github.com/brastronomy/cosmic-time-dilation-map/blob/37deca8/PLAN.md)), and the result is in the study.
 
 ## Before you rely on this
 
-- **This is an amateur study**, not peer-reviewed research.
+- **This is an amateur study** by Renato Moura Cavalcanti da Silva, not peer-reviewed research.
 - **The claim of novelty is weak evidence.** It rests on a short web search and on the titles of the eight papers that cite the 2023 proposal. If you know an earlier measurement, please open an issue.
 - **The idea is not mine.** It comes from [Oayda and Lewis (2023)](https://arxiv.org/abs/2305.06771).
 - **It was developed with an AI assistant** (Claude, by Anthropic), which proposed the question, wrote the code, ran the calculations and drafted the text.
